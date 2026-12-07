@@ -1,0 +1,400 @@
+{
+  "Sy_from_Su": {
+    "target": "Sy",
+    "target_unit": "MPa",
+    "kind": "property-to-property",
+    "model": "Gradient Boosting",
+    "n_rows_used": 1544,
+    "numeric_inputs": {
+      "Su": {
+        "unit": "MPa",
+        "min": 69.0,
+        "max": 2220.0
+      },
+      "E": {
+        "unit": "MPa",
+        "min": 73000.0,
+        "max": 219000.0
+      },
+      "Ro": {
+        "unit": "kg/m3",
+        "min": 1750.0,
+        "max": 8930.0
+      },
+      "mu": {
+        "unit": "-",
+        "min": 0.2,
+        "max": 0.35
+      }
+    },
+    "categorical_inputs": {
+      "Family": [
+        "Aluminium alloy",
+        "Cast iron",
+        "Copper-base / other non-ferrous",
+        "Magnesium alloy",
+        "Steel / ferrous"
+      ],
+      "HT_class": [
+        "annealed",
+        "as_rolled_or_extruded",
+        "case_or_surface_hardened",
+        "cast",
+        "cold_worked",
+        "heat_treated_unspecified",
+        "normalized",
+        "other",
+        "quenched_tempered",
+        "unspecified",
+        "wrought"
+      ]
+    },
+    "target_range": [
+      28.0,
+      2048.0
+    ],
+    "sklearn_version": "1.9.1",
+    "seed": 42,
+    "high_dependence_inputs": [
+      "Su"
+    ],
+    "note": "Metrics were measured BEFORE the final refit on all rows; see reports/metrics_*.csv.",
+    "holdout_best": {
+      "task": "Sy_from_Su",
+      "model": "Gradient Boosting",
+      "n_test": 307,
+      "R2": 0.959899771081433,
+      "MAE": 42.74538333598575,
+      "RMSE": 54.21084614178574
+    }
+  },
+  "Su_from_Sy": {
+    "target": "Su",
+    "target_unit": "MPa",
+    "kind": "property-to-property",
+    "model": "Gradient Boosting",
+    "n_rows_used": 1544,
+    "numeric_inputs": {
+      "Sy": {
+        "unit": "MPa",
+        "min": 28.0,
+        "max": 2048.0
+      },
+      "E": {
+        "unit": "MPa",
+        "min": 73000.0,
+        "max": 219000.0
+      },
+      "Ro": {
+        "unit": "kg/m3",
+        "min": 1750.0,
+        "max": 8930.0
+      },
+      "mu": {
+        "unit": "-",
+        "min": 0.2,
+        "max": 0.35
+      }
+    },
+    "categorical_inputs": {
+      "Family": [
+        "Aluminium alloy",
+        "Cast iron",
+        "Copper-base / other non-ferrous",
+        "Magnesium alloy",
+        "Steel / ferrous"
+      ],
+      "HT_class": [
+        "annealed",
+        "as_rolled_or_extruded",
+        "case_or_surface_hardened",
+        "cast",
+        "cold_worked",
+        "heat_treated_unspecified",
+        "normalized",
+        "other",
+        "quenched_tempered",
+        "unspecified",
+        "wrought"
+      ]
+    },
+    "target_range": [
+      69.0,
+      2220.0
+    ],
+    "sklearn_version": "1.9.1",
+    "seed": 42,
+    "high_dependence_inputs": [
+      "Sy"
+    ],
+    "note": "Metrics were measured BEFORE the final refit on all rows; see reports/metrics_*.csv.",
+    "holdout_best": {
+      "task": "Su_from_Sy",
+      "model": "Gradient Boosting",
+      "n_test": 307,
+      "R2": 0.9544227971269472,
+      "MAE": 52.47024118456041,
+      "RMSE": 67.16969572895593
+    }
+  },
+  "A5_from_Su_Sy": {
+    "target": "A5",
+    "target_unit": "%",
+    "kind": "property-to-property",
+    "model": "Extra Trees",
+    "n_rows_used": 1338,
+    "numeric_inputs": {
+      "Su": {
+        "unit": "MPa",
+        "min": 69.0,
+        "max": 2220.0
+      },
+      "Sy": {
+        "unit": "MPa",
+        "min": 28.0,
+        "max": 2048.0
+      },
+      "E": {
+        "unit": "MPa",
+        "min": 73000.0,
+        "max": 219000.0
+      },
+      "Ro": {
+        "unit": "kg/m3",
+        "min": 1750.0,
+        "max": 8930.0
+      },
+      "mu": {
+        "unit": "-",
+        "min": 0.2,
+        "max": 0.35
+      }
+    },
+    "categorical_inputs": {
+      "Family": [
+        "Aluminium alloy",
+        "Cast iron",
+        "Copper-base / other non-ferrous",
+        "Magnesium alloy",
+        "Steel / ferrous"
+      ],
+      "HT_class": [
+        "annealed",
+        "as_rolled_or_extruded",
+        "case_or_surface_hardened",
+        "cast",
+        "cold_worked",
+        "heat_treated_unspecified",
+        "normalized",
+        "other",
+        "quenched_tempered",
+        "unspecified",
+        "wrought"
+      ]
+    },
+    "target_range": [
+      0.5,
+      70.0
+    ],
+    "sklearn_version": "1.9.1",
+    "seed": 42,
+    "high_dependence_inputs": [],
+    "note": "Metrics were measured BEFORE the final refit on all rows; see reports/metrics_*.csv.",
+    "holdout_best": {
+      "task": "A5_from_Su_Sy",
+      "model": "Extra Trees",
+      "n_test": 274,
+      "R2": 0.8264799257412054,
+      "MAE": 3.03276104106761,
+      "RMSE": 4.763999857130886
+    }
+  },
+  "Bhn_from_Su": {
+    "target": "Bhn",
+    "target_unit": "HB",
+    "kind": "property-to-property",
+    "model": "Extra Trees",
+    "n_rows_used": 463,
+    "numeric_inputs": {
+      "Su": {
+        "unit": "MPa",
+        "min": 69.0,
+        "max": 2220.0
+      },
+      "E": {
+        "unit": "MPa",
+        "min": 73000.0,
+        "max": 216000.0
+      },
+      "Ro": {
+        "unit": "kg/m3",
+        "min": 2700.0,
+        "max": 8030.0
+      },
+      "mu": {
+        "unit": "-",
+        "min": 0.2,
+        "max": 0.33
+      }
+    },
+    "categorical_inputs": {
+      "Family": [
+        "Aluminium alloy",
+        "Cast iron",
+        "Steel / ferrous"
+      ],
+      "HT_class": [
+        "annealed",
+        "as_rolled_or_extruded",
+        "cast",
+        "cold_worked",
+        "normalized",
+        "quenched_tempered",
+        "unspecified",
+        "wrought"
+      ]
+    },
+    "target_range": [
+      19.0,
+      627.0
+    ],
+    "sklearn_version": "1.9.1",
+    "seed": 42,
+    "high_dependence_inputs": [
+      "Su"
+    ],
+    "note": "Metrics were measured BEFORE the final refit on all rows; see reports/metrics_*.csv.",
+    "holdout_best": {
+      "task": "Bhn_from_Su",
+      "model": "Extra Trees",
+      "n_test": 82,
+      "R2": 0.9884213027058051,
+      "MAE": 7.587765582655827,
+      "RMSE": 12.572106525273972
+    }
+  },
+  "Su_context_only": {
+    "target": "Su",
+    "target_unit": "MPa",
+    "kind": "context-only (no strength input)",
+    "model": "Gradient Boosting",
+    "n_rows_used": 1544,
+    "numeric_inputs": {
+      "E": {
+        "unit": "MPa",
+        "min": 73000.0,
+        "max": 219000.0
+      },
+      "Ro": {
+        "unit": "kg/m3",
+        "min": 1750.0,
+        "max": 8930.0
+      },
+      "mu": {
+        "unit": "-",
+        "min": 0.2,
+        "max": 0.35
+      }
+    },
+    "categorical_inputs": {
+      "Family": [
+        "Aluminium alloy",
+        "Cast iron",
+        "Copper-base / other non-ferrous",
+        "Magnesium alloy",
+        "Steel / ferrous"
+      ],
+      "HT_class": [
+        "annealed",
+        "as_rolled_or_extruded",
+        "case_or_surface_hardened",
+        "cast",
+        "cold_worked",
+        "heat_treated_unspecified",
+        "normalized",
+        "other",
+        "quenched_tempered",
+        "unspecified",
+        "wrought"
+      ]
+    },
+    "target_range": [
+      69.0,
+      2220.0
+    ],
+    "sklearn_version": "1.9.1",
+    "seed": 42,
+    "high_dependence_inputs": [],
+    "note": "Metrics were measured BEFORE the final refit on all rows; see reports/metrics_*.csv.",
+    "holdout_best": {
+      "task": "Su_context_only",
+      "model": "Gradient Boosting",
+      "n_test": 307,
+      "R2": 0.62834324656118,
+      "MAE": 147.4424036727847,
+      "RMSE": 191.809697835446
+    }
+  },
+  "Sy_context_only": {
+    "target": "Sy",
+    "target_unit": "MPa",
+    "kind": "context-only (no strength input)",
+    "model": "Gradient Boosting",
+    "n_rows_used": 1544,
+    "numeric_inputs": {
+      "E": {
+        "unit": "MPa",
+        "min": 73000.0,
+        "max": 219000.0
+      },
+      "Ro": {
+        "unit": "kg/m3",
+        "min": 1750.0,
+        "max": 8930.0
+      },
+      "mu": {
+        "unit": "-",
+        "min": 0.2,
+        "max": 0.35
+      }
+    },
+    "categorical_inputs": {
+      "Family": [
+        "Aluminium alloy",
+        "Cast iron",
+        "Copper-base / other non-ferrous",
+        "Magnesium alloy",
+        "Steel / ferrous"
+      ],
+      "HT_class": [
+        "annealed",
+        "as_rolled_or_extruded",
+        "case_or_surface_hardened",
+        "cast",
+        "cold_worked",
+        "heat_treated_unspecified",
+        "normalized",
+        "other",
+        "quenched_tempered",
+        "unspecified",
+        "wrought"
+      ]
+    },
+    "target_range": [
+      28.0,
+      2048.0
+    ],
+    "sklearn_version": "1.9.1",
+    "seed": 42,
+    "high_dependence_inputs": [],
+    "note": "Metrics were measured BEFORE the final refit on all rows; see reports/metrics_*.csv.",
+    "holdout_best": {
+      "task": "Sy_context_only",
+      "model": "Gradient Boosting",
+      "n_test": 307,
+      "R2": 0.6313141859424224,
+      "MAE": 122.46376081865068,
+      "RMSE": 164.37697116091667
+    }
+  }
+}

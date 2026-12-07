@@ -1,0 +1,1 @@
+{"constraints": [{"property": "Su", "min": 400}, {"property": "Sy", "min": 250}, {"property": "Ro", "max": 3000}], "criteria": [{"property": "Su", "weight": 3}, {"property": "Sy", "weight": 2}, {"property": "Ro", "weight": 2}, {"property": "A5", "weight": 1}], "top_n": 5, "sensitivity_samples": 300}

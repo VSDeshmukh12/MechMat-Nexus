@@ -1,0 +1,32 @@
+test_compare_three_and_missing_stays_null (__main__.Compare.test_compare_three_and_missing_stays_null) ... ok
+test_invalid_compare (__main__.Compare.test_invalid_compare) ... ok
+test_cors_allows_frontend_origin_only (__main__.Health.test_cors_allows_frontend_origin_only) ... ok
+test_health_ok_and_all_models_loaded (__main__.Health.test_health_ok_and_all_models_loaded) ... ok
+test_unknown_route_404_and_wrong_method_405 (__main__.Health.test_unknown_route_404_and_wrong_method_405) ... ok
+test_bad_query_parameters_422 (__main__.Materials.test_bad_query_parameters_422) ... ok
+test_detail_and_unknown_id (__main__.Materials.test_detail_and_unknown_id) ... ok
+test_missing_values_are_null_never_zero (__main__.Materials.test_missing_values_are_null_never_zero)
+Rule 10: missing properties must never be fabricated or replaced with zero. ... ok
+test_pH_is_never_exposed (__main__.Materials.test_pH_is_never_exposed) ... ok
+test_search_filters_sort_and_paging (__main__.Materials.test_search_filters_sort_and_paging) ... ok
+test_total_matches_documented_1299_and_ids_unique (__main__.Materials.test_total_matches_documented_1299_and_ids_unique) ... ok
+test_model_performance_and_properties (__main__.Performance.test_model_performance_and_properties) ... ok
+test_context_only_is_typical_property_estimate (__main__.Predict.test_context_only_is_typical_property_estimate) ... ok
+test_invalid_inputs_rejected_with_422 (__main__.Predict.test_invalid_inputs_rejected_with_422) ... ok
+test_malformed_json_and_wrong_content (__main__.Predict.test_malformed_json_and_wrong_content) ... ok
+test_nan_and_infinity_rejected (__main__.Predict.test_nan_and_infinity_rejected) ... ok
+test_no_zero_fill_when_defaults_disallowed (__main__.Predict.test_no_zero_fill_when_defaults_disallowed) ... ok
+test_valid_prediction_is_labelled_estimate (__main__.Predict.test_valid_prediction_is_labelled_estimate) ... ok
+test_constraint_on_missing_property_excludes_instead_of_zero_fill (__main__.Recommend.test_constraint_on_missing_property_excludes_instead_of_zero_fill) ... ok
+test_documented_example (__main__.Recommend.test_documented_example) ... ok
+test_every_ranked_material_satisfies_constraints (__main__.Recommend.test_every_ranked_material_satisfies_constraints) ... ok
+test_example_request_files_run (__main__.Recommend.test_example_request_files_run) ... ok
+test_impossible_constraints_give_200_with_message_not_error (__main__.Recommend.test_impossible_constraints_give_200_with_message_not_error) ... ok
+test_invalid_requests_422 (__main__.Recommend.test_invalid_requests_422) ... ok
+test_no_stack_trace_leak_on_garbage (__main__.Robustness.test_no_stack_trace_leak_on_garbage) ... ok
+test_repeated_requests_stable (__main__.Robustness.test_repeated_requests_stable) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.831s
+
+OK

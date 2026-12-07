@@ -1,0 +1,989 @@
+{
+  "request": {
+    "criteria": [
+      {
+        "property": "Bhn",
+        "weight": 3.0,
+        "direction": null
+      },
+      {
+        "property": "Su",
+        "weight": 2.0,
+        "direction": null
+      },
+      {
+        "property": "A5",
+        "weight": 1.0,
+        "direction": null
+      }
+    ],
+    "constraints": [
+      {
+        "property": "Bhn",
+        "min": 150.0,
+        "max": null
+      },
+      {
+        "property": "Su",
+        "min": 500.0,
+        "max": null
+      }
+    ],
+    "families": null,
+    "top_n": 5
+  },
+  "funnel": {
+    "records_in_dataset": 1552,
+    "unique_alternatives": 1299,
+    "excluded_by_family_filter": 0,
+    "failed_constraints": 614,
+    "excluded_only_because_property_missing": 456,
+    "passed_constraints": 229,
+    "not_ranked_missing_criterion_values": 4,
+    "ranked": 225
+  },
+  "criteria": [
+    {
+      "property": "Bhn",
+      "label": "Brinell hardness",
+      "unit": "HB",
+      "derived": false,
+      "type": "benefit (higher is better)",
+      "direction": "benefit",
+      "direction_overridden": false,
+      "weight_input": 3.0,
+      "weight_normalized": 0.5,
+      "candidates_with_value": 229,
+      "missing_among_candidates": 0
+    },
+    {
+      "property": "Su",
+      "label": "Ultimate tensile strength",
+      "unit": "MPa",
+      "derived": false,
+      "type": "benefit (higher is better)",
+      "direction": "benefit",
+      "direction_overridden": false,
+      "weight_input": 2.0,
+      "weight_normalized": 0.3333333333333333,
+      "candidates_with_value": 229,
+      "missing_among_candidates": 0
+    },
+    {
+      "property": "A5",
+      "label": "Elongation (ductility)",
+      "unit": "%",
+      "derived": false,
+      "type": "benefit (higher is better)",
+      "direction": "benefit",
+      "direction_overridden": false,
+      "weight_input": 1.0,
+      "weight_normalized": 0.16666666666666666,
+      "candidates_with_value": 225,
+      "missing_among_candidates": 4
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "alt_id": "730e826d4b",
+      "name": "ANSI Steel SAE 5160 tempered at 400 F",
+      "also_listed_as": [],
+      "standards": [
+        "ANSI"
+      ],
+      "family": "Steel / ferrous",
+      "heat_treatment_classes": [
+        "quenched_tempered"
+      ],
+      "n_dataset_records": 1,
+      "topsis_score": 0.6964066815081974,
+      "distance_to_ideal": 0.030912709445306465,
+      "distance_to_worst": 0.07091005002408927,
+      "properties": {
+        "Su": 2220.0,
+        "Sy": 1793.0,
+        "Ro": 7860.0,
+        "E": 207000.0,
+        "A5": 4.0,
+        "Bhn": 627.0,
+        "HV": null,
+        "Su_per_Ro": 282.4427480916031,
+        "Sy_per_Ro": 228.11704834605598
+      },
+      "constraints_satisfied": [
+        {
+          "property": "Bhn",
+          "requirement": ">= 150 HB",
+          "actual": 627.0,
+          "satisfied": true,
+          "margin_pct": 318.0
+        },
+        {
+          "property": "Su",
+          "requirement": ">= 500 MPa",
+          "actual": 2220.0,
+          "satisfied": true,
+          "margin_pct": 344.0
+        }
+      ],
+      "criterion_scores": [
+        {
+          "property": "Bhn",
+          "value": 627.0,
+          "unit": "HB",
+          "weight": 0.5,
+          "position_0_to_1": 1.0,
+          "best_in_set": 627.0,
+          "worst_in_set": 150.0
+        },
+        {
+          "property": "Su",
+          "value": 2220.0,
+          "unit": "MPa",
+          "weight": 0.3333333333333333,
+          "position_0_to_1": 1.0,
+          "best_in_set": 2220.0,
+          "worst_in_set": 500.0
+        },
+        {
+          "property": "A5",
+          "value": 4.0,
+          "unit": "%",
+          "weight": 0.16666666666666666,
+          "position_0_to_1": 0.05084745762711865,
+          "best_in_set": 60.0,
+          "worst_in_set": 1.0
+        }
+      ],
+      "notes": [],
+      "explanation": "Ranked #1 of 225 qualifying alternatives with TOPSIS closeness 0.696 (1 = best possible, 0 = worst possible among these candidates). It meets all 2 mandatory requirement(s): Bhn 627 HB >= 150 HB; Su 2,220 MPa >= 500 MPa. Strong on: Bhn (627 HB), Su (2,220 MPa). Trade-off (weak among candidates): A5 (4 %).",
+      "data_source": "dataset values (no predictions)"
+    },
+    {
+      "rank": 2,
+      "alt_id": "ef4a7c07b7",
+      "name": "ANSI Steel SAE 8740 tempered at 400 F",
+      "also_listed_as": [],
+      "standards": [
+        "ANSI"
+      ],
+      "family": "Steel / ferrous",
+      "heat_treatment_classes": [
+        "quenched_tempered"
+      ],
+      "n_dataset_records": 1,
+      "topsis_score": 0.6876141091734519,
+      "distance_to_ideal": 0.028716743323098193,
+      "distance_to_worst": 0.06321040244880585,
+      "properties": {
+        "Su": 1999.0,
+        "Sy": 1655.0,
+        "Ro": 7860.0,
+        "E": 207000.0,
+        "A5": 10.0,
+        "Bhn": 578.0,
+        "HV": null,
+        "Su_per_Ro": 254.3256997455471,
+        "Sy_per_Ro": 210.55979643765903
+      },
+      "constraints_satisfied": [
+        {
+          "property": "Bhn",
+          "requirement": ">= 150 HB",
+          "actual": 578.0,
+          "satisfied": true,
+          "margin_pct": 285.33333333333337
+        },
+        {
+          "property": "Su",
+          "requirement": ">= 500 MPa",
+          "actual": 1999.0,
+          "satisfied": true,
+          "margin_pct": 299.8
+        }
+      ],
+      "criterion_scores": [
+        {
+          "property": "Bhn",
+          "value": 578.0,
+          "unit": "HB",
+          "weight": 0.5,
+          "position_0_to_1": 0.8972746331236897,
+          "best_in_set": 627.0,
+          "worst_in_set": 150.0
+        },
+        {
+          "property": "Su",
+          "value": 1999.0,
+          "unit": "MPa",
+          "weight": 0.3333333333333333,
+          "position_0_to_1": 0.8715116279069768,
+          "best_in_set": 2220.0,
+          "worst_in_set": 500.0
+        },
+        {
+          "property": "A5",
+          "value": 10.0,
+          "unit": "%",
+          "weight": 0.16666666666666666,
+          "position_0_to_1": 0.15254237288135594,
+          "best_in_set": 60.0,
+          "worst_in_set": 1.0
+        }
+      ],
+      "notes": [],
+      "explanation": "Ranked #2 of 225 qualifying alternatives with TOPSIS closeness 0.688 (1 = best possible, 0 = worst possible among these candidates). It meets all 2 mandatory requirement(s): Bhn 578 HB >= 150 HB; Su 1,999 MPa >= 500 MPa. Strong on: Bhn (578 HB), Su (1,999 MPa). Trade-off (weak among candidates): A5 (10 %).",
+      "data_source": "dataset values (no predictions)"
+    },
+    {
+      "rank": 3,
+      "alt_id": "16ae6dda04",
+      "name": "ANSI Steel SAE 9255 tempered at 400 F",
+      "also_listed_as": [],
+      "standards": [
+        "ANSI"
+      ],
+      "family": "Steel / ferrous",
+      "heat_treatment_classes": [
+        "quenched_tempered"
+      ],
+      "n_dataset_records": 1,
+      "topsis_score": 0.6701359482225947,
+      "distance_to_ideal": 0.03283878550080402,
+      "distance_to_worst": 0.06671369778392769,
+      "properties": {
+        "Su": 2103.0,
+        "Sy": 2048.0,
+        "Ro": 7860.0,
+        "E": 207000.0,
+        "A5": 1.0,
+        "Bhn": 601.0,
+        "HV": null,
+        "Su_per_Ro": 267.55725190839695,
+        "Sy_per_Ro": 260.55979643765903
+      },
+      "constraints_satisfied": [
+        {
+          "property": "Bhn",
+          "requirement": ">= 150 HB",
+          "actual": 601.0,
+          "satisfied": true,
+          "margin_pct": 300.6666666666667
+        },
+        {
+          "property": "Su",
+          "requirement": ">= 500 MPa",
+          "actual": 2103.0,
+          "satisfied": true,
+          "margin_pct": 320.6
+        }
+      ],
+      "criterion_scores": [
+        {
+          "property": "Bhn",
+          "value": 601.0,
+          "unit": "HB",
+          "weight": 0.5,
+          "position_0_to_1": 0.9454926624737946,
+          "best_in_set": 627.0,
+          "worst_in_set": 150.0
+        },
+        {
+          "property": "Su",
+          "value": 2103.0,
+          "unit": "MPa",
+          "weight": 0.3333333333333333,
+          "position_0_to_1": 0.9319767441860465,
+          "best_in_set": 2220.0,
+          "worst_in_set": 500.0
+        },
+        {
+          "property": "A5",
+          "value": 1.0,
+          "unit": "%",
+          "weight": 0.16666666666666666,
+          "position_0_to_1": 0.0,
+          "best_in_set": 60.0,
+          "worst_in_set": 1.0
+        }
+      ],
+      "notes": [],
+      "explanation": "Ranked #3 of 225 qualifying alternatives with TOPSIS closeness 0.670 (1 = best possible, 0 = worst possible among these candidates). It meets all 2 mandatory requirement(s): Bhn 601 HB >= 150 HB; Su 2,103 MPa >= 500 MPa. Strong on: Bhn (601 HB), Su (2,103 MPa). Trade-off (weak among candidates): A5 (1 %).",
+      "data_source": "dataset values (no predictions)"
+    },
+    {
+      "rank": 4,
+      "alt_id": "3dd2589d9e",
+      "name": "ANSI Steel SAE 51440C tempered at 600 F",
+      "also_listed_as": [],
+      "standards": [
+        "ANSI"
+      ],
+      "family": "Steel / ferrous",
+      "heat_treatment_classes": [
+        "quenched_tempered"
+      ],
+      "n_dataset_records": 1,
+      "topsis_score": 0.6549074660096834,
+      "distance_to_ideal": 0.0330772071029,
+      "distance_to_worst": 0.06277304708958321,
+      "properties": {
+        "Su": 1965.0,
+        "Sy": 1896.0,
+        "Ro": 8030.0,
+        "E": 200000.0,
+        "A5": 2.0,
+        "Bhn": 580.0,
+        "HV": null,
+        "Su_per_Ro": 244.7073474470735,
+        "Sy_per_Ro": 236.1145703611457
+      },
+      "constraints_satisfied": [
+        {
+          "property": "Bhn",
+          "requirement": ">= 150 HB",
+          "actual": 580.0,
+          "satisfied": true,
+          "margin_pct": 286.6666666666667
+        },
+        {
+          "property": "Su",
+          "requirement": ">= 500 MPa",
+          "actual": 1965.0,
+          "satisfied": true,
+          "margin_pct": 293.0
+        }
+      ],
+      "criterion_scores": [
+        {
+          "property": "Bhn",
+          "value": 580.0,
+          "unit": "HB",
+          "weight": 0.5,
+          "position_0_to_1": 0.9014675052410901,
+          "best_in_set": 627.0,
+          "worst_in_set": 150.0
+        },
+        {
+          "property": "Su",
+          "value": 1965.0,
+          "unit": "MPa",
+          "weight": 0.3333333333333333,
+          "position_0_to_1": 0.8517441860465116,
+          "best_in_set": 2220.0,
+          "worst_in_set": 500.0
+        },
+        {
+          "property": "A5",
+          "value": 2.0,
+          "unit": "%",
+          "weight": 0.16666666666666666,
+          "position_0_to_1": 0.01694915254237288,
+          "best_in_set": 60.0,
+          "worst_in_set": 1.0
+        }
+      ],
+      "notes": [],
+      "explanation": "Ranked #4 of 225 qualifying alternatives with TOPSIS closeness 0.655 (1 = best possible, 0 = worst possible among these candidates). It meets all 2 mandatory requirement(s): Bhn 580 HB >= 150 HB; Su 1,965 MPa >= 500 MPa. Strong on: Bhn (580 HB), Su (1,965 MPa). Trade-off (weak among candidates): A5 (2 %).",
+      "data_source": "dataset values (no predictions)"
+    },
+    {
+      "rank": 5,
+      "alt_id": "d7b694a6cb",
+      "name": "ANSI Steel SAE 4150 tempered at 400 F",
+      "also_listed_as": [],
+      "standards": [
+        "ANSI"
+      ],
+      "family": "Steel / ferrous",
+      "heat_treatment_classes": [
+        "quenched_tempered"
+      ],
+      "n_dataset_records": 1,
+      "topsis_score": 0.651363091936338,
+      "distance_to_ideal": 0.030789161434112082,
+      "distance_to_worst": 0.057523810376921496,
+      "properties": {
+        "Su": 1931.0,
+        "Sy": 1724.0,
+        "Ro": 7860.0,
+        "E": 207000.0,
+        "A5": 10.0,
+        "Bhn": 530.0,
+        "HV": null,
+        "Su_per_Ro": 245.6743002544529,
+        "Sy_per_Ro": 219.3384223918575
+      },
+      "constraints_satisfied": [
+        {
+          "property": "Bhn",
+          "requirement": ">= 150 HB",
+          "actual": 530.0,
+          "satisfied": true,
+          "margin_pct": 253.33333333333331
+        },
+        {
+          "property": "Su",
+          "requirement": ">= 500 MPa",
+          "actual": 1931.0,
+          "satisfied": true,
+          "margin_pct": 286.2
+        }
+      ],
+      "criterion_scores": [
+        {
+          "property": "Bhn",
+          "value": 530.0,
+          "unit": "HB",
+          "weight": 0.5,
+          "position_0_to_1": 0.7966457023060797,
+          "best_in_set": 627.0,
+          "worst_in_set": 150.0
+        },
+        {
+          "property": "Su",
+          "value": 1931.0,
+          "unit": "MPa",
+          "weight": 0.3333333333333333,
+          "position_0_to_1": 0.8319767441860465,
+          "best_in_set": 2220.0,
+          "worst_in_set": 500.0
+        },
+        {
+          "property": "A5",
+          "value": 10.0,
+          "unit": "%",
+          "weight": 0.16666666666666666,
+          "position_0_to_1": 0.15254237288135594,
+          "best_in_set": 60.0,
+          "worst_in_set": 1.0
+        }
+      ],
+      "notes": [],
+      "explanation": "Ranked #5 of 225 qualifying alternatives with TOPSIS closeness 0.651 (1 = best possible, 0 = worst possible among these candidates). It meets all 2 mandatory requirement(s): Bhn 530 HB >= 150 HB; Su 1,931 MPa >= 500 MPa. Strong on: Bhn (530 HB), Su (1,931 MPa). Trade-off (weak among candidates): A5 (10 %).",
+      "data_source": "dataset values (no predictions)"
+    }
+  ],
+  "total_ranked": 225,
+  "not_rankable": [
+    {
+      "alt_id": "aec1b5eb27",
+      "name": "GOST Steel 35ChM GOST 4543-71 Quenching and cooling in the oil [Su=1000, Sy=850]",
+      "missing_criteria": [
+        "A5"
+      ]
+    },
+    {
+      "alt_id": "3cfe91fbda",
+      "name": "GOST Steel 35G2 GOST 4543-71 Quenching and cooling in the water",
+      "missing_criteria": [
+        "A5"
+      ]
+    },
+    {
+      "alt_id": "65cc068bb8",
+      "name": "GOST Steel 40G2 GOST 4543-71 Quenching and cooling in the oil",
+      "missing_criteria": [
+        "A5"
+      ]
+    },
+    {
+      "alt_id": "e798ebb2ca",
+      "name": "GOST Steel 45G2 GOST 4543-71 Quenching and cooling in the oil",
+      "missing_criteria": [
+        "A5"
+      ]
+    }
+  ],
+  "not_rankable_truncated": false,
+  "disclosures": [
+    "The dataset does not establish whether Su and Sy are minimum-specified or typical values. Treat them as handbook values of unknown type and confirm against the governing standard or supplier certificate before design use.",
+    "Units are provisional (MPa, kg/m³, %, HB, HV): consistent with the data but not stated in the source.",
+    "Only dataset values are used. No predicted/estimated property is mixed into scoring. Missing properties are never filled with zero or a guess.",
+    "Brinell (HB) and Vickers (HV) values are kept separate and never converted: the dataset does not support a reliable conversion.",
+    "No cost, availability, manufacturability, corrosion, fatigue, thermal or sustainability data exist in the dataset, so none are scored.",
+    "Material family and heat-treatment class are rule-based derivations by this project, not source columns.",
+    "Rankings are a screening aid for the data supplied, not a certified material selection."
+  ],
+  "method": "TOPSIS (vector normalisation, Euclidean distance); see docs/TOPSIS_METHODOLOGY.md",
+  "messages": [],
+  "sensitivity": {
+    "available": true,
+    "method": {
+      "description": "One-at-a-time weight sweep and random weight perturbation (Dirichlet). Experimental; not a confidence interval; ignores uncertainty in property values.",
+      "n_samples": 1000,
+      "seed": 42,
+      "concentration": 20.0,
+      "sweep_grid": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ]
+    },
+    "tracked": [
+      "ANSI Steel SAE 5160 tempered at 400 F",
+      "ANSI Steel SAE 8740 tempered at 400 F",
+      "ANSI Steel SAE 9255 tempered at 400 F",
+      "ANSI Steel SAE 51440C tempered at 600 F",
+      "ANSI Steel SAE 4150 tempered at 400 F"
+    ],
+    "one_at_a_time": {
+      "Bhn": {
+        "weights": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "rank_of_tracked": {
+          "ANSI Steel SAE 5160 tempered at 400 F": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ANSI Steel SAE 8740 tempered at 400 F": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            4
+          ],
+          "ANSI Steel SAE 9255 tempered at 400 F": [
+            5,
+            5,
+            5,
+            5,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2
+          ],
+          "ANSI Steel SAE 51440C tempered at 600 F": [
+            12,
+            12,
+            12,
+            10,
+            7,
+            4,
+            4,
+            4,
+            4,
+            4,
+            3
+          ],
+          "ANSI Steel SAE 4150 tempered at 400 F": [
+            4,
+            4,
+            4,
+            3,
+            4,
+            5,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "leader_at_weight": [
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ]
+        ],
+        "base_weight": 0.5,
+        "base_leader_first_at_weights": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ]
+      },
+      "Su": {
+        "weights": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "rank_of_tracked": {
+          "ANSI Steel SAE 5160 tempered at 400 F": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ANSI Steel SAE 8740 tempered at 400 F": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "ANSI Steel SAE 9255 tempered at 400 F": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "ANSI Steel SAE 51440C tempered at 600 F": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "ANSI Steel SAE 4150 tempered at 400 F": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            7,
+            7,
+            7
+          ]
+        },
+        "leader_at_weight": [
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ]
+        ],
+        "base_weight": 0.3333,
+        "base_leader_first_at_weights": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ]
+      },
+      "A5": {
+        "weights": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "rank_of_tracked": {
+          "ANSI Steel SAE 5160 tempered at 400 F": [
+            1,
+            1,
+            1,
+            1,
+            14,
+            59,
+            121,
+            182,
+            198,
+            214,
+            214
+          ],
+          "ANSI Steel SAE 8740 tempered at 400 F": [
+            3,
+            2,
+            2,
+            2,
+            13,
+            49,
+            104,
+            139,
+            165,
+            172,
+            172
+          ],
+          "ANSI Steel SAE 9255 tempered at 400 F": [
+            2,
+            3,
+            3,
+            5,
+            21,
+            89,
+            151,
+            196,
+            207,
+            217,
+            225
+          ],
+          "ANSI Steel SAE 51440C tempered at 600 F": [
+            4,
+            4,
+            5,
+            14,
+            27,
+            95,
+            159,
+            197,
+            209,
+            216,
+            219
+          ],
+          "ANSI Steel SAE 4150 tempered at 400 F": [
+            6,
+            6,
+            4,
+            4,
+            17,
+            62,
+            113,
+            149,
+            166,
+            173,
+            172
+          ]
+        },
+        "leader_at_weight": [
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 5160 tempered at 400 F"
+          ],
+          [
+            "ANSI Steel SAE 30301 annealed"
+          ],
+          [
+            "ANSI Steel SAE 30301 annealed"
+          ],
+          [
+            "ANSI Steel SAE 30301 annealed"
+          ],
+          [
+            "ANSI Steel SAE 30301 annealed"
+          ],
+          [
+            "ANSI Steel SAE 30301 annealed"
+          ],
+          [
+            "ANSI Steel SAE 30301 annealed"
+          ],
+          [
+            "ANSI Steel SAE 30301 annealed"
+          ]
+        ],
+        "base_weight": 0.1667,
+        "base_leader_first_at_weights": [
+          0.0,
+          0.1,
+          0.2,
+          0.3
+        ]
+      }
+    },
+    "monte_carlo": {
+      "stability": [
+        {
+          "name": "ANSI Steel SAE 5160 tempered at 400 F",
+          "base_rank": 1,
+          "share_rank1": 0.919,
+          "share_top3": 0.947,
+          "rank_min": 1,
+          "rank_p05": 1.0,
+          "rank_median": 1.0,
+          "rank_p95": 6.0499999999999545,
+          "rank_max": 40
+        },
+        {
+          "name": "ANSI Steel SAE 8740 tempered at 400 F",
+          "base_rank": 2,
+          "share_rank1": 0.016,
+          "share_top3": 0.946,
+          "rank_min": 1,
+          "rank_p05": 2.0,
+          "rank_median": 2.0,
+          "rank_p95": 6.0,
+          "rank_max": 37
+        },
+        {
+          "name": "ANSI Steel SAE 9255 tempered at 400 F",
+          "base_rank": 3,
+          "share_rank1": 0.0,
+          "share_top3": 0.888,
+          "rank_min": 2,
+          "rank_p05": 2.0,
+          "rank_median": 3.0,
+          "rank_p95": 14.0,
+          "rank_max": 67
+        },
+        {
+          "name": "ANSI Steel SAE 51440C tempered at 600 F",
+          "base_rank": 4,
+          "share_rank1": 0.0,
+          "share_top3": 0.0,
+          "rank_min": 4,
+          "rank_p05": 4.0,
+          "rank_median": 4.0,
+          "rank_p95": 21.0,
+          "rank_max": 79
+        },
+        {
+          "name": "ANSI Steel SAE 4150 tempered at 400 F",
+          "base_rank": 5,
+          "share_rank1": 0.0,
+          "share_top3": 0.024,
+          "rank_min": 3,
+          "rank_p05": 4.0,
+          "rank_median": 5.0,
+          "rank_p95": 12.0,
+          "rank_max": 50
+        }
+      ],
+      "note": "Ties count as shared rank, so rank-1 shares of tied candidates can add to more than 100%."
+    },
+    "summary": "Across 1000 random weight sets close to yours, 'ANSI Steel SAE 5160 tempered at 400 F' (rank 1 with your weights) ranked first in 92% and in the top 3 in 95% of them."
+  }
+}

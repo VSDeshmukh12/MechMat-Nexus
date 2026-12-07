@@ -1,0 +1,7 @@
+task,model,R2_holdout_shuffled_target
+Sy_from_Su,Gradient Boosting,-0.16628000943268417
+Su_from_Sy,Gradient Boosting,-0.12084188229034987
+A5_from_Su_Sy,Extra Trees,-0.3319459225170256
+Bhn_from_Su,Extra Trees,-0.17182736884713568
+Su_context_only,Gradient Boosting,0.013127310262008862
+Sy_context_only,Gradient Boosting,-0.037967159018924335

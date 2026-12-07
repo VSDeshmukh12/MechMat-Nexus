@@ -1,0 +1,32 @@
+PASS - original unchanged: Data.csv 
+PASS - original unchanged: Decision Tree.py 
+PASS - original unchanged: decision_tree.png 
+PASS - original unchanged: material.csv 
+PASS - no rows dropped by cleaning 
+PASS - 51 suspect G set to missing + flagged 
+PASS - original G preserved in G_original 
+PASS - 8 Sy spec-limit rows flagged 
+PASS - [Sy_from_Su] target not in inputs 
+PASS - [Sy_from_Su] model file loads 
+PASS - [Sy_from_Su] spec-limit rows excluded (n=1544)
+PASS - [Su_from_Sy] target not in inputs 
+PASS - [Su_from_Sy] model file loads 
+PASS - [Su_from_Sy] spec-limit rows excluded (n=1544)
+PASS - [A5_from_Su_Sy] target not in inputs 
+PASS - [A5_from_Su_Sy] model file loads 
+PASS - [A5_from_Su_Sy] spec-limit rows excluded (n=1338)
+PASS - [Bhn_from_Su] target not in inputs 
+PASS - [Bhn_from_Su] model file loads 
+PASS - [Su_context_only] target not in inputs 
+PASS - [Su_context_only] model file loads 
+PASS - [Sy_context_only] target not in inputs 
+PASS - [Sy_context_only] model file loads 
+PASS - [Sy_context_only] spec-limit rows excluded (n=1544)
+PASS - grouped CV: no group appears in train and test 
+PASS - identical numeric signatures always share one group 
+PASS - Sy_from_Su(Su=500 steel) is in 150-500 MPa and < Su -> 263 MPa
+PASS - Bhn_from_Su(Su=700 steel) near 700/3.45~203 HB (150-260) -> 208 HB
+PASS - shuffled-target R2 <= 0.1 for all tasks (no pipeline leakage) 
+PASS - every model beats the mean baseline in grouped CV (R2_mean) 
+
+30/30 checks passed

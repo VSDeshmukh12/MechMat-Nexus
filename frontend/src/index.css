@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 243 245 248; --surface: 255 255 255; --surface2: 241 245 249; --line: 218 225 235; --ink: 15 23 42; --muted: 95 109 130;
+  --accent: 30 64 175; --accent-ink: 255 255 255; --dataset: 30 64 175; --estimate: 194 65 12;
+  --good: 21 128 61; --warn: 161 98 7; --bad: 185 28 28; --nav: 15 23 42; --nav-ink: 203 213 225;
+  color-scheme: light;
+}
+.dark {
+  --bg: 10 15 28; --surface: 17 24 39; --surface2: 30 41 59; --line: 51 65 85; --ink: 226 232 240; --muted: 148 163 184;
+  --accent: 96 165 250; --accent-ink: 10 15 28; --dataset: 96 165 250; --estimate: 251 146 60;
+  --good: 74 222 128; --warn: 251 191 36; --bad: 248 113 113; --nav: 7 11 21; --nav-ink: 203 213 225;
+  color-scheme: dark;
+}
+html, body, #root { height: 100%; }
+body { @apply bg-bg text-ink font-sans antialiased; font-variant-numeric: tabular-nums; }
+
+@layer components {
+  .card { @apply rounded-xl border border-line bg-surface shadow-card; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-surface px-3.5 py-2 text-sm font-medium text-ink transition hover:bg-surface2 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply border-transparent bg-accent text-accent-ink hover:opacity-90 hover:bg-accent; }
+  .btn-sm { @apply px-2.5 py-1.5 text-xs; }
+  .input, .select { @apply w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm text-ink placeholder:text-muted focus:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:opacity-60; }
+  .label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-muted; }
+  .th { @apply whitespace-nowrap border-b border-line bg-surface2 px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-muted; }
+  .td { @apply border-b border-line px-3 py-2 align-top text-sm; }
+  .h-page { @apply text-2xl font-bold tracking-tight; }
+}
+.recharts-text, .recharts-legend-item-text { fill: rgb(var(--muted)); }
+.recharts-cartesian-grid line { stroke: rgb(var(--line)); }

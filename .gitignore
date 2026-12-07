@@ -1,0 +1,23 @@
+data/raw_zip_extract/
+__pycache__/
+.venv/
+node_modules/
+dist/
+frontend/dist/
+frontend/tests-e2e/E2E_RESULTS.txt
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache and test files
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

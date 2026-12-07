@@ -1,0 +1,4 @@
+{"description": "High-strength ductile steel: Su>=800, Sy>=600, A5>=10 mandatory; steel family only; rank on specific strength, strength and ductility",
+ "families": ["Steel / ferrous"],
+ "constraints": [{"property":"Su","min":800},{"property":"Sy","min":600},{"property":"A5","min":10}],
+ "criteria": [{"property":"Su","weight":3},{"property":"Sy","weight":3},{"property":"A5","weight":2},{"property":"E","weight":1}], "top_n": 5}

@@ -1,0 +1,53 @@
+{
+  "sha256_Data_csv": "9bc33dafa69f847a5a53d1e707d759e5ac95695388ceb5d58d6c4972b399e50e",
+  "rows": 1552,
+  "cols": 15,
+  "missing_pct": {
+    "Std": 0.0,
+    "ID": 0.0,
+    "Material": 0.0,
+    "Heat treatment": 48.3,
+    "Su": 0.0,
+    "Sy": 0.0,
+    "A5": 13.3,
+    "Bhn": 70.2,
+    "E": 0.0,
+    "G": 0.0,
+    "mu": 0.0,
+    "Ro": 0.0,
+    "pH": 87.6,
+    "Desc": 36.8,
+    "HV": 89.4
+  },
+  "unique_Material_names": 1225,
+  "exact_duplicate_rows_excl_ID": 4,
+  "duplicate_Std_Material_HT_keys": 92,
+  "rows_with_identical_6_numeric_signature_to_earlier_row": 394,
+  "distinct_6_numeric_signatures": 1158,
+  "distinct_E_G_mu_Ro_combos": 100,
+  "Sy_max_limit_rows": 8,
+  "Sy_gt_Su_rows": 4,
+  "G_inconsistent_gt15pct": 51,
+  "G_inconsistent_values": {
+    "743000": 29,
+    "769000": 22
+  },
+  "G_within_5pct": 1213,
+  "family_counts_rough": {
+    "Steel / ferrous": 968,
+    "Aluminium alloy": 251,
+    "Copper-base / other non-ferrous": 183,
+    "Cast iron": 113,
+    "Magnesium alloy": 37
+  },
+  "target_nonnull": {
+    "Su": 1552,
+    "Sy": 1552,
+    "A5": 1346,
+    "Bhn": 463,
+    "HV": 165,
+    "pH": 193
+  },
+  "Bhn_or_HV_any": 628,
+  "Bhn_and_HV_both": 0
+}

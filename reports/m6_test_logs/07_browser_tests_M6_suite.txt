@@ -1,0 +1,72 @@
+variants written to /tmp/mmn_variants
+PASS  Nav: sidebar link 'Dashboard' opens /  — h1="Dashboard"
+PASS  Nav: 'Dashboard' link is marked active
+PASS  Nav: sidebar link 'Explorer' opens /explorer  — h1="Material Explorer"
+PASS  Nav: 'Explorer' link is marked active
+PASS  Nav: sidebar link 'Prediction' opens /predict  — h1="Prediction Studio"
+PASS  Nav: 'Prediction' link is marked active
+PASS  Nav: sidebar link 'Recommend' opens /recommend  — h1="Material Recommendation"
+PASS  Nav: 'Recommend' link is marked active
+PASS  Nav: sidebar link 'Comparison' opens /compare  — h1="Material Comparison"
+PASS  Nav: 'Comparison' link is marked active
+PASS  Nav: sidebar link 'Explain' opens /explain  — h1="Explainable AI"
+PASS  Nav: 'Explain' link is marked active
+PASS  Nav: sidebar link 'About' opens /about  — h1="About MechMat Nexus"
+PASS  Nav: 'About' link is marked active
+PASS  Nav: unknown route shows 'Page not found' (no blank page)
+PASS  Nav: browser Back works
+PASS  Nav: browser Forward works
+PASS  Nav: deep link + reload works on /compare
+PASS  Nav: deep link + reload works on /explain
+PASS  Nav: deep link + reload works on /recommend
+PASS  State: compare selection survives navigation to another page and back
+PASS  State: compare selection after full reload is either restored or shows a clear empty state (never a crash)
+PASS  Missing data: material without HV shows a 'missing/not available' marker, not 0  — "Vickers hardness\tno dataset value\t—"
+PASS  Controls: sweep of 0/0 buttons on Dashboard caused no uncaught error
+PASS  Controls: sweep of 24/52 buttons on Explorer caused no uncaught error
+PASS  Controls: sweep of 0/1 buttons on Prediction caused no uncaught error
+PASS  Controls: sweep of 6/6 buttons on Recommend caused no uncaught error
+PASS  Controls: sweep of 1/7 buttons on Comparison caused no uncaught error
+PASS  Controls: sweep of 0/0 buttons on Explain caused no uncaught error
+PASS  Controls: sweep of 0/0 buttons on About caused no uncaught error
+PASS  Predict: double-click submit shows exactly one result
+PASS  Slow API: Explorer shows a loading indicator while waiting
+PASS  Slow API: Explorer finishes loading afterwards
+PASS  Real degraded server (8101): banner state = degraded
+PASS  Real degraded server: banner shows the server's own scikit-learn warning
+PASS  Real degraded server: prediction still usable and still labelled an estimate
+PASS  Real degraded server: Explorer (data only) works normally
+PASS  Real server with a missing model (8102): banner = degraded
+PASS  Missing model: Predict shows the 'Model not loaded' callout AND blocks submit
+PASS  Missing model: banner names the missing model and does not blame scikit-learn
+PASS  Missing model: the other models still work
+PASS  Real server without dataset (8103, HTTP 503): banner = unavailable
+PASS  No dataset: Explorer shows an error/empty state, not a blank or crashed page
+PASS  No dataset: / renders without crashing
+PASS  No dataset: /predict renders without crashing
+PASS  No dataset: /recommend renders without crashing
+PASS  No dataset: /compare renders without crashing
+PASS  No dataset: /explain renders without crashing
+PASS  No dataset: /about renders without crashing
+PASS  Before kill: copy backend (8104) serves Explorer
+Terminated
+PASS  After kill: Explorer shows an error state (no blank page, no crash)
+PASS  After kill + reload: banner = offline and tells the user how to start the API
+PASS  Offline: Predict page does not allow a misleading result (no prediction shown)
+PASS  Recovery: after restarting the backend a reload shows healthy status again
+PASS  Mobile 390px: sidebar hidden, menu button visible
+PASS  Mobile 390px: menu opens, link 'Explorer' navigates to /explorer and closes the menu
+PASS  Mobile 390px: menu opens, link 'Prediction' navigates to /predict and closes the menu
+PASS  Mobile 390px: menu opens, link 'Recommend' navigates to /recommend and closes the menu
+PASS  Mobile 390px: menu opens, link 'Comparison' navigates to /compare and closes the menu
+PASS  Mobile 390px: menu opens, link 'Explain' navigates to /explain and closes the menu
+PASS  Mobile 390px: menu opens, link 'About' navigates to /about and closes the menu
+PASS  Mobile 390px: prediction works end-to-end and page does not scroll sideways
+PASS  Theme: dark/light choice persists when changing page
+PASS  No uncaught page errors anywhere in the M6 run
+PASS  No console errors (excluding expected network failures) in normal flows
+
+65 passed, 0 failed
+Terminated
+Terminated
+Terminated

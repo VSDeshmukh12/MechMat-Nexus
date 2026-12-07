@@ -1,0 +1,14 @@
+MechMat Nexus - Git checkpoints (the .git folder is NOT part of this ZIP)
+Note: the M5 ZIP contained no Git history. The repository below was created in the cloud workspace at the start of M6;
+earlier milestones (M1-M5) are therefore represented only by the single "M5 baseline" commit (tag m5-baseline).
+Checkpoints are listed oldest first.
+
+76e7915  2026-12-06  M5 baseline (extracted from MechMat_Nexus_M5.zip)
+13f3947  2026-12-06  M6: add live-API integration tests (26)
+6b61db3  2026-12-06  M6: browser integration tests with real degraded/offline backends; banner explains missing-model degradation
+022d777  2026-12-06  M6: run_all.ps1 stops on first failing step; add run_app.ps1 (UNTESTED on Windows)
+8e9fb4c  2026-12-06  M6: fix shared-request abort bug under StrictMode (dev server dashboard stuck loading); harden e2e tests
+a803ed8  2026-12-06  M6: documentation (README, ARCHITECTURE, TEST_REPORT, KNOWN_LIMITATIONS), logs, test logs, screenshots
+
+Tags: m5-baseline = unmodified contents of MechMat_Nexus_M5.zip; m6-complete = M6 deliverable (GIT_LOG.txt itself added in the final packaging step).
+Verification at m6-complete: git diff m5-baseline m6-complete -- src/mmn src/mmn_api models data scripts tests  -> empty.

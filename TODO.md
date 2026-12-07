@@ -1,0 +1,12 @@
+# TODO
+- [x] M1 Dataset audit
+- [x] M2 Cleaning + ML (approved)
+- [x] M3 TOPSIS recommendation engine (approved)
+- [x] M4 FastAPI backend (awaiting approval)
+- [x] M5 React + TypeScript + Tailwind + Recharts frontend: Dashboard, Material Explorer, Prediction Studio, Recommendation, Comparison, Explainable AI, About (done; awaiting approval)
+- [x] M6 Integration testing + hardening (done; awaiting approval)
+- [ ] M7 Finalisation: README, setup, screenshots, demo instructions
+- [ ] Optional: SHAP (needs install), uncertainty intervals, AHP weighting helper, near-equivalent alloy matching, material-level prediction (look up a material then predict)
+- [ ] User to confirm: meaning of `pH`; Su/Sy minimum vs typical (disclosed as unknown)
+- [ ] User: run run_all.ps1 then run_app.ps1 on Windows (Python 3.11+, Node 18+) and report any error - Windows is UNVERIFIED
+- [ ] Later ideas (not M6): code-splitting (bundle ~700 kB), chart text alternatives, keyboard/screen-reader audit, other browsers, material-level prediction

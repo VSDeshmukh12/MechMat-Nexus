@@ -1,0 +1,43 @@
+PASS  Dashboard: status pill reflects API
+PASS  Dashboard: material count equals API total  — API=1299
+PASS  Dashboard: model table has 6 task rows
+PASS  Explorer: first page has 25 rows
+PASS  Explorer: search result count matches API  — API=6
+PASS  Explorer: family filter count matches API  — Aluminium alloy=209
+PASS  Explorer: pagination moves to page 2
+PASS  Explorer: empty state for no matches
+PASS  Explorer: sort by Su desc shows API's top material  — ANSI Steel SAE 5160 tempered at 400 F
+PASS  Explorer: detail panel opens with Dataset badge
+PASS  Predict: submit disabled until inputs valid
+PASS  Predict: displayed value equals API value  — ≈ 462.1 MPa vs 462.0600766297443
+PASS  Predict: labelled as estimate, not measurement
+PASS  Predict: shows warnings + defaulted inputs
+PASS  Predict: context-only task is labelled 'Typical Property Estimate'
+PASS  Predict: negative input blocked client-side
+PASS  Recommend: rank-1 material equals API rank-1  — ANSI Aluminum Alloy 7178-T6 Wrought
+PASS  Recommend: score shown equals API score
+PASS  Recommend: funnel + sensitivity + score chart rendered
+PASS  Recommend: impossible constraints -> empty state
+PASS  Recommend: min>max blocked client-side
+PASS  Compare: table shows 3 materials + radar
+PASS  Compare: fewer than 2 -> guidance empty state
+PASS  Explain: all-models table lists 6 candidates
+PASS  Explain: switching task updates charts
+PASS  About: live status from API
+PASS  Mobile 390px /: no horizontal page scroll  — overflow=0px
+PASS  Mobile 390px /explorer: no horizontal page scroll  — overflow=0px
+PASS  Mobile 390px /predict: no horizontal page scroll  — overflow=0px
+PASS  Mobile 390px /recommend: no horizontal page scroll  — overflow=0px
+PASS  Mobile 390px /compare: no horizontal page scroll  — overflow=0px
+PASS  Mobile 390px /explain: no horizontal page scroll  — overflow=0px
+PASS  Mobile 390px /about: no horizontal page scroll  — overflow=0px
+PASS  Dark mode toggles
+PASS  State: degraded (sklearn mismatch) banner
+PASS  State: degraded banner shows warning text
+PASS  State: unavailable (503 body) banner
+PASS  State: API offline banner on Explorer
+PASS  State: offline page shows error with retry guidance
+PASS  State: HTTP 500 shows error state with Retry
+PASS  No uncaught browser console errors during normal flows  — []
+
+41 passed, 0 failed
